@@ -1,0 +1,12 @@
+fastapi~=0.139.2
+pydantic~=2.13.4
+uvicorn~=0.51.0
+python-dotenv~=1.2.2
+requests~=2.34.2
+beautifulsoup4~=4.15.0
+sentence-transformers~=5.6.0
+faiss-cpu~=1.14.3
+openai-whisper==20250625
+python-multipart~=0.0.32
+openai~=2.46.0
+sarvamai~=0.1.28

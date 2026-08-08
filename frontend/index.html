@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchemeSaathi | योजना साथी</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="components.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="header-content">
+            <p class="eyebrow">Government scheme guidance</p>
+            <h1>SchemeSaathi <span lang="hi">योजना साथी</span></h1>
+            <p>
+                Speak or type your needs to find relevant government schemes.
+                <span lang="hi">सरकारी योजनाएँ जानने के लिए बोलें या लिखें।</span>
+            </p>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="input-panel" aria-labelledby="ask-heading">
+            <h2 id="ask-heading">How can we help? <span lang="hi">हम कैसे मदद करें?</span></h2>
+
+            <div class="voice-area">
+                <button id="record-button" class="record-button" type="button"
+                        aria-pressed="false">
+                    <span class="microphone-icon" aria-hidden="true">🎙️</span>
+                    <span id="record-label">Speak / बोलें</span>
+                </button>
+                <p id="recording-status" class="helper-text" aria-live="polite">
+                    Tap once to start. Tap again to stop.
+                </p>
+            </div>
+
+            <div class="divider"><span>OR / या</span></div>
+
+            <form id="text-form">
+                <label for="query-input">Type your question / अपना सवाल लिखें</label>
+                <textarea id="query-input" rows="3"
+                    placeholder="Example: I am a farmer and need crop insurance"
+                    required></textarea>
+                <button id="ask-button" class="primary-button" type="submit">
+                    Find schemes / योजनाएँ खोजें
+                </button>
+            </form>
+        </section>
+
+        <section id="loading-box" class="message-box loading-box" hidden
+                 aria-live="polite">
+            <span class="spinner" aria-hidden="true"></span>
+            <div>
+                <strong>Please wait / कृपया प्रतीक्षा करें</strong>
+                <p>We are listening, searching, and preparing your answer.</p>
+            </div>
+        </section>
+
+        <section id="error-box" class="message-box error-box" hidden role="alert"></section>
+
+        <section id="results" class="results" hidden aria-live="polite">
+            <div class="result-block">
+                <h2>What we heard / <span lang="hi">हमने क्या सुना</span></h2>
+                <p id="transcript-text"></p>
+            </div>
+
+            <div class="result-block answer-block">
+                <h2>Your answer / <span lang="hi">आपका उत्तर</span></h2>
+                <p id="answer-text"></p>
+            </div>
+
+            <div class="schemes-section">
+                <h2>Possible scheme matches / <span lang="hi">संभावित योजनाएँ</span></h2>
+                <p class="helper-text">Always verify eligibility on the official page.</p>
+                <div id="schemes-list" class="schemes-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

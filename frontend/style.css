@@ -1,0 +1,144 @@
+:root {
+    --green-dark: #174c3c;
+    --green: #24745b;
+    --green-light: #e9f5ef;
+    --orange: #b84918;
+    --ink: #17211d;
+    --muted: #53615b;
+    --white: #ffffff;
+    --border: #cbd7d1;
+    --error: #9b1c1c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f7f5;
+    color: var(--ink);
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button,
+textarea {
+    font: inherit;
+}
+
+.page-header {
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 32px 20px;
+}
+
+.header-content,
+.page-content {
+    width: min(760px, 100%);
+    margin: 0 auto;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #c8eadc;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 4px 0 8px;
+    font-size: clamp(2rem, 7vw, 3.2rem);
+    line-height: 1.2;
+}
+
+.page-header p:last-child {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.page-content {
+    padding: 24px 16px 48px;
+}
+
+.input-panel,
+.result-block,
+.schemes-section {
+    margin-bottom: 20px;
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+h2 {
+    margin: 0 0 16px;
+    color: var(--green-dark);
+    font-size: 1.4rem;
+    line-height: 1.35;
+}
+
+.voice-area {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    text-align: center;
+}
+
+.record-button {
+    width: 156px;
+    min-height: 156px;
+    padding: 16px;
+    border: 5px solid #f7c4aa;
+    border-radius: 50%;
+    background: var(--orange);
+    color: var(--white);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.record-button.recording {
+    background: var(--error);
+    border-color: #efb1b1;
+}
+
+.microphone-icon {
+    display: block;
+    font-size: 3rem;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    color: var(--muted);
+}
+
+.divider::before,
+.divider::after {
+    height: 1px;
+    flex: 1;
+    background: var(--border);
+    content: "";
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+textarea {
+    width: 100%;
+    min-height: 112px;
+    padding: 14px;
+    border: 2px solid #879890;
+    border-radius: 10px;
+    color: var(--ink);
+    resize: vertical;
+}

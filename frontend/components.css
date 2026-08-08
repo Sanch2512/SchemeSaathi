@@ -1,0 +1,129 @@
+.primary-button {
+    width: 100%;
+    min-height: 56px;
+    margin-top: 12px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--green);
+    color: var(--white);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+    outline: 4px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.helper-text {
+    margin: 6px 0;
+    color: var(--muted);
+}
+
+.message-box {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.message-box[hidden],
+.results[hidden] {
+    display: none;
+}
+
+.loading-box {
+    background: #fff4dc;
+    border: 2px solid #d8981f;
+}
+
+.loading-box p {
+    margin: 2px 0 0;
+}
+
+.spinner {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 auto;
+    border: 5px solid #edd7ad;
+    border-top-color: var(--orange);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.error-box {
+    background: #fff0f0;
+    border: 2px solid var(--error);
+    color: var(--error);
+}
+
+.answer-block {
+    background: var(--green-light);
+}
+
+#answer-text,
+#transcript-text {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.schemes-list {
+    display: grid;
+    gap: 14px;
+}
+
+.scheme-card {
+    padding: 18px;
+    border-left: 6px solid var(--green);
+    border-radius: 8px;
+    background: #f8faf9;
+}
+
+.scheme-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.scheme-card p {
+    margin: 0 0 12px;
+}
+
+.scheme-card a {
+    display: inline-block;
+    min-height: 48px;
+    padding: 9px 14px;
+    border-radius: 8px;
+    background: var(--green-dark);
+    color: var(--white);
+    font-weight: bold;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 520px) {
+    .input-panel,
+    .result-block,
+    .schemes-section {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spinner {
+        animation: none;
+    }
+}

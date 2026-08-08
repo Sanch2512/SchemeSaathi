@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python-generated cache files
+**/__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+
+# Raw source data can be large and can be recreated
+backend/data/raw/*
+!backend/data/raw/.gitkeep
+
+# Throwaway inspection code and manually downloaded datasets
+scratch/
+
+# Generated vector indexes can be rebuilt
+backend/index/*.faiss
+backend/index/**/*.faiss
+
+# User audio must not be committed
+audio_uploads/
+uploads/audio/
+
+# macOS metadata
+.DS_Store
